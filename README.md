@@ -1,4 +1,4 @@
-# Diffusion Model — Text-to-Image Generation with Stable Diffusion
+# Diffusion Model: Text-to-Image Generation with Stable Diffusion
 
 A hands-on notebook introducing **Stable Diffusion** for text-to-image generation. The notebook walks through loading pretrained diffusion models via the HuggingFace `diffusers` library, generating images from custom text prompts, tuning key generation parameters, and comparing outputs across multiple model variants.
 
